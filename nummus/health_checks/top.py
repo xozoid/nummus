@@ -13,6 +13,7 @@ from nummus.health_checks.missing_valuations import MissingAssetValuations
 from nummus.health_checks.outlier_asset_price import OutlierAssetPrice
 from nummus.health_checks.overdrawn_accounts import OverdrawnAccounts
 from nummus.health_checks.typos import Typos
+from nummus.health_checks.unbalanced_splits import UnbalancedSplits
 from nummus.health_checks.unbalanced_transfers import UnbalancedTransfers
 from nummus.health_checks.uncleared_transactions import UnclearedTransactions
 from nummus.health_checks.unnecessary_slits import UnnecessarySplits
@@ -25,6 +26,7 @@ HEALTH_CHECKS: list[type[HealthCheck]] = [
     DatabaseIntegrity,
     CategoryDirection,
     DuplicateTransactions,
+    UnbalancedSplits,
     UnbalancedTransfers,
     MissingAssetValuations,
     OutlierAssetPrice,
